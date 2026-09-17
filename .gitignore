@@ -1,0 +1,24 @@
+# Gradle cache
+.gradle
+
+# Gradle build output
+build
+
+# Kotlin plugin data
+.kotlin
+
+# Eclipse / Java tooling
+.project
+.settings/
+.classpath
+
+# Java compiled output
+*.class
+
+# Neovim temporary files
+*.swp
+*.swo
+
+# OS junk
+Thumbs.db
+.DS_Store
