@@ -1,3 +1,6 @@
+import java.ut
+
+
 public class Dungeon {
 
   public static void main(String[] args) {
@@ -12,4 +15,13 @@ public class Dungeon {
 
     IO.println("What is thy name Champion?");
   }
+
+  int numDice;
+
+  int sizeDice;
+
+  static int diceRoll(int numDice, int sizeDice) {
+
+    
+
 }
