@@ -1,4 +1,4 @@
-import java.util.random.*;
+import java.util.Random;
 
 public class DiceRoller {
   public static void main(String[] args) {
@@ -7,6 +7,12 @@ public class DiceRoller {
 
     int sidesDice = Integer.parseInt(args[1]);
 
-    int[] rolls;
+    int[] roll;
+
+    for (int i = 1; i <= numDice; i++)
+        Random rand = new Random();
+        roll = rand.nextInt(sidesDice) + 1;
+
+
   }
 }
