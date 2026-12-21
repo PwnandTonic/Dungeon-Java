@@ -7,12 +7,11 @@ public class DiceRoller {
 
     int sidesDice = Integer.parseInt(args[1]);
 
-    int[] roll;
+    Random rand = new Random();
 
-    for (int i = 1; i <= numDice; i++)
-        Random rand = new Random();
-        roll = rand.nextInt(sidesDice) + 1;
-
-
+    for (int i = 1; i <= numDice; i++) {
+      int roll = rand.nextInt(sidesDice) + 1;
+      IO.println(roll);
+    }
   }
 }
